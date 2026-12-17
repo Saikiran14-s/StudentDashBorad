@@ -5,6 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8f636d24-0c9a-49bf-b549-fe8ade9a4f48" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/FILE.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataclass.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/emp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab_codes/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab_codes/lab1_code.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab_codes/lab2_codes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab_codes/lab3_codes.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -15,17 +22,12 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Jupyter Notebook" />
         <option value="Python Script" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="PUSH_TAGS">
-      <GitPushTagMode>
-        <option name="argument" value="--tags" />
-        <option name="title" value="All" />
-      </GitPushTagMode>
-    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -42,61 +44,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000102843565362" />
-      <entry key="S2" value="1.080621002991685" />
-      <entry key="S5" value="1.5724302294719061" />
-      <entry key="S10" value="2.2875187124857916" />
-      <entry key="S30" value="4.259311209950396" />
-      <entry key="S60" value="7.202817062762251" />
-      <entry key="M2" value="12.1920948525079" />
-      <entry key="M5" value="24.147952021815023" />
-      <entry key="M10" value="43.389359477353636" />
-      <entry key="M15" value="61.316014004023884" />
-      <entry key="M30" value="98.7343465577277" />
-      <entry key="H1" value="132.7672611805208" />
-      <entry key="H2" value="156.33804950991276" />
-      <entry key="H4" value="170.30603559342168" />
-      <entry key="D1" value="183.25464277845705" />
-      <entry key="W1" value="185.60449242335355" />
+      <entry key="MS100" value="1.0000000043691506" />
+      <entry key="MS500" value="1.0213366200467515" />
+      <entry key="S2" value="1.5054534054644888" />
+      <entry key="S5" value="2.527030553989083" />
+      <entry key="S10" value="3.850477124271688" />
+      <entry key="S30" value="8.605499509091414" />
+      <entry key="S60" value="15.907991863394958" />
+      <entry key="M2" value="27.190679014519713" />
+      <entry key="M5" value="51.19200405740878" />
+      <entry key="M10" value="81.85464291695882" />
+      <entry key="M15" value="107.59869892960678" />
+      <entry key="M30" value="171.74662428951166" />
+      <entry key="H1" value="265.28071389801084" />
+      <entry key="H2" value="367.9690462288317" />
+      <entry key="H4" value="450.4807485675979" />
+      <entry key="D1" value="545.3108306809813" />
+      <entry key="W1" value="564.6718817382161" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="9.929213646263405E-163" />
-      <entry key="S10" value="9.964543966636474E-82" />
-      <entry key="S30" value="9.989426058331866E-28" />
-      <entry key="S60" value="3.1958848071834156E-14" />
-      <entry key="M2" value="1.9661107985293341E-7" />
-      <entry key="M5" value="0.00280784411225732" />
-      <entry key="M10" value="0.07317567844892495" />
-      <entry key="M15" value="0.21921252452542164" />
-      <entry key="M30" value="0.660297716151023" />
-      <entry key="H1" value="1.1483689661268697" />
-      <entry key="H2" value="1.5152342090315536" />
-      <entry key="H4" value="1.7407479270164194" />
-      <entry key="D1" value="1.954241983648296" />
-      <entry key="W1" value="1.9933978252446067" />
+      <entry key="S2" value="6.5297686397020085E-83" />
+      <entry key="S5" value="1.3364697015165401E-33" />
+      <entry key="S10" value="3.65577584312351E-17" />
+      <entry key="S30" value="3.318892504239454E-6" />
+      <entry key="S60" value="0.0018217827818487707" />
+      <entry key="M2" value="0.04268236563013602" />
+      <entry key="M5" value="0.2840917354926969" />
+      <entry key="M10" value="0.5715876588551081" />
+      <entry key="M15" value="0.8158873495691685" />
+      <entry key="M30" value="1.6129549654166468" />
+      <entry key="H1" value="3.041503426456541" />
+      <entry key="H2" value="4.7046323549121984" />
+      <entry key="H4" value="6.0599305471167515" />
+      <entry key="D1" value="7.624930438378194" />
+      <entry key="W1" value="7.944972596696986" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8526348917679567" />
-      <entry key="MS500" value="0.9686280834583162" />
-      <entry key="S2" value="1.0719280731646763" />
-      <entry key="S5" value="1.5671010570092982" />
-      <entry key="S10" value="2.283298214283113" />
-      <entry key="S30" value="4.244513877750036" />
-      <entry key="S60" value="7.166279968028047" />
-      <entry key="M2" value="12.144813360186106" />
-      <entry key="M5" value="24.107818728121217" />
-      <entry key="M10" value="43.41850765823881" />
-      <entry key="M15" value="61.48849636190978" />
-      <entry key="M30" value="99.35110907167801" />
-      <entry key="H1" value="133.88424455488743" />
-      <entry key="H2" value="157.83421544518103" />
-      <entry key="H4" value="172.03624555310662" />
-      <entry key="D1" value="185.20697315895444" />
-      <entry key="W1" value="187.5976131357088" />
+      <entry key="MS100" value="0.8526348951722441" />
+      <entry key="MS500" value="0.988916789528583" />
+      <entry key="S2" value="1.4907506207043484" />
+      <entry key="S5" value="2.467602147597216" />
+      <entry key="S10" value="3.6970295862556934" />
+      <entry key="S30" value="8.374758621396218" />
+      <entry key="S60" value="15.707173469280825" />
+      <entry key="M2" value="27.084817886117516" />
+      <entry key="M5" value="51.3754854335265" />
+      <entry key="M10" value="82.34514197236257" />
+      <entry key="M15" value="108.33688076310297" />
+      <entry key="M30" value="173.27983444292582" />
+      <entry key="H1" value="268.2478852391906" />
+      <entry key="H2" value="372.61753206326676" />
+      <entry key="H4" value="456.5051179002634" />
+      <entry key="D1" value="552.9284238811233" />
+      <entry key="W1" value="572.6157654183382" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,20 +114,24 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.Sample.executor": "Run",
+    "Python.emp.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.Sample">
+  <component name="RunManager">
     <configuration name="Sample" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="StudentDashBoard" />
       <option name="ENV_FILES" value="" />
@@ -202,7 +208,16 @@
       <workItem from="1795408044872" duration="817000" />
       <workItem from="1795605294662" duration="2554000" />
       <workItem from="1796011164927" duration="2334000" />
-      <workItem from="1796028212573" duration="329000" />
+      <workItem from="1796028212573" duration="482000" />
+      <workItem from="1796219900553" duration="401000" />
+      <workItem from="1796875680485" duration="697000" />
+      <workItem from="1796890556211" duration="30000" />
+      <workItem from="1796901482258" duration="1334000" />
+      <workItem from="1797230499216" duration="2227000" />
+      <workItem from="1797243763151" duration="356000" />
+      <workItem from="1797244756649" duration="4473000" />
+      <workItem from="1797489979125" duration="1202000" />
+      <workItem from="1797505294220" duration="2988000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -276,7 +291,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796013720700</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1796028553229</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796028553229</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -287,7 +310,8 @@
     <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/StudentDashBoard$Sample.coverage" NAME="Sample Coverage Results" MODIFIED="1796012667360" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv" />
+    <SUITE FILE_PATH="coverage/StudentDashBoard$emp.coverage" NAME="emp Coverage Results" MODIFIED="1797508615926" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/StudentDashBoard$Sample.coverage" NAME="Sample Coverage Results" MODIFIED="1797506839066" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv" />
     <SUITE FILE_PATH="coverage/StudentDashBoard$main.coverage" NAME="main Coverage Results" MODIFIED="1795606230284" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv" />
   </component>
 </project>
