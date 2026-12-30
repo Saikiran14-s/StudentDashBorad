@@ -4,14 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8f636d24-0c9a-49bf-b549-fe8ade9a4f48" name="Changes" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/FILE.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dataclass.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/emp.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab_codes/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab_codes/lab1_code.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab_codes/lab2_codes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lab_codes/lab3_codes.py" afterDir="false" />
+    <list default="true" id="8f636d24-0c9a-49bf-b549-fe8ade9a4f48" name="Changes" comment="Pandas commit">
+      <change afterPath="$PROJECT_DIR$/Saiko_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,61 +39,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000043691506" />
-      <entry key="MS500" value="1.0213366200467515" />
-      <entry key="S2" value="1.5054534054644888" />
-      <entry key="S5" value="2.527030553989083" />
-      <entry key="S10" value="3.850477124271688" />
-      <entry key="S30" value="8.605499509091414" />
-      <entry key="S60" value="15.907991863394958" />
-      <entry key="M2" value="27.190679014519713" />
-      <entry key="M5" value="51.19200405740878" />
-      <entry key="M10" value="81.85464291695882" />
-      <entry key="M15" value="107.59869892960678" />
-      <entry key="M30" value="171.74662428951166" />
-      <entry key="H1" value="265.28071389801084" />
-      <entry key="H2" value="367.9690462288317" />
-      <entry key="H4" value="450.4807485675979" />
-      <entry key="D1" value="545.3108306809813" />
-      <entry key="W1" value="564.6718817382161" />
+      <entry key="MS100" value="1.0000000000000087" />
+      <entry key="MS500" value="1.00153877712119" />
+      <entry key="S2" value="1.1980587027312422" />
+      <entry key="S5" value="1.5232600423840488" />
+      <entry key="S10" value="1.7233671560031245" />
+      <entry key="S30" value="1.8976759610831393" />
+      <entry key="S60" value="1.94745764549849" />
+      <entry key="M2" value="1.9735132267094304" />
+      <entry key="M5" value="2.1349991334221254" />
+      <entry key="M10" value="5.612083569140951" />
+      <entry key="M15" value="15.097640984773376" />
+      <entry key="M30" value="63.11320049911703" />
+      <entry key="H1" value="166.7226679525279" />
+      <entry key="H2" value="306.60684156725716" />
+      <entry key="H4" value="434.4812985515271" />
+      <entry key="D1" value="596.1686399314631" />
+      <entry key="W1" value="630.9610782365895" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.5297686397020085E-83" />
-      <entry key="S5" value="1.3364697015165401E-33" />
-      <entry key="S10" value="3.65577584312351E-17" />
-      <entry key="S30" value="3.318892504239454E-6" />
-      <entry key="S60" value="0.0018217827818487707" />
-      <entry key="M2" value="0.04268236563013602" />
-      <entry key="M5" value="0.2840917354926969" />
-      <entry key="M10" value="0.5715876588551081" />
-      <entry key="M15" value="0.8158873495691685" />
-      <entry key="M30" value="1.6129549654166468" />
-      <entry key="H1" value="3.041503426456541" />
-      <entry key="H2" value="4.7046323549121984" />
-      <entry key="H4" value="6.0599305471167515" />
-      <entry key="D1" value="7.624930438378194" />
-      <entry key="W1" value="7.944972596696986" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.25476448902229E-175" />
+      <entry key="S10" value="3.5422655025030076E-88" />
+      <entry key="S30" value="7.07555269773335E-30" />
+      <entry key="S60" value="2.6599911953375897E-15" />
+      <entry key="M2" value="5.158441592608218E-8" />
+      <entry key="M5" value="0.001254935644769238" />
+      <entry key="M10" value="0.04155422927567789" />
+      <entry key="M15" value="0.14876222151903154" />
+      <entry key="M30" value="0.6927674229764059" />
+      <entry key="H1" value="2.0205299687908966" />
+      <entry key="H2" value="4.003220456861541" />
+      <entry key="H4" value="5.9040263768972565" />
+      <entry key="D1" value="8.36991232776054" />
+      <entry key="W1" value="8.906658558608301" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8526348951722441" />
-      <entry key="MS500" value="0.988916789528583" />
-      <entry key="S2" value="1.4907506207043484" />
-      <entry key="S5" value="2.467602147597216" />
-      <entry key="S10" value="3.6970295862556934" />
-      <entry key="S30" value="8.374758621396218" />
-      <entry key="S60" value="15.707173469280825" />
-      <entry key="M2" value="27.084817886117516" />
-      <entry key="M5" value="51.3754854335265" />
-      <entry key="M10" value="82.34514197236257" />
-      <entry key="M15" value="108.33688076310297" />
-      <entry key="M30" value="173.27983444292582" />
-      <entry key="H1" value="268.2478852391906" />
-      <entry key="H2" value="372.61753206326676" />
-      <entry key="H4" value="456.5051179002634" />
-      <entry key="D1" value="552.9284238811233" />
-      <entry key="W1" value="572.6157654183382" />
+      <entry key="MS100" value="0.7526233737055379" />
+      <entry key="MS500" value="0.9460903435539831" />
+      <entry key="S2" value="1.1773357111438767" />
+      <entry key="S5" value="1.5105315831316042" />
+      <entry key="S10" value="1.7156322192166356" />
+      <entry key="S30" value="1.8946988174921677" />
+      <entry key="S60" value="1.9459120589902263" />
+      <entry key="M2" value="1.97272547549496" />
+      <entry key="M5" value="2.1355546151149025" />
+      <entry key="M10" value="5.648792295230795" />
+      <entry key="M15" value="15.235387311215602" />
+      <entry key="M30" value="63.77817343398887" />
+      <entry key="H1" value="168.6996809782235" />
+      <entry key="H2" value="310.56606312725523" />
+      <entry key="H4" value="440.3527961674886" />
+      <entry key="D1" value="604.5308841296131" />
+      <entry key="W1" value="639.8665720365932" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,8 +108,10 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Saiko_demo.executor": "Run",
     "Python.Sample.executor": "Run",
     "Python.emp.executor": "Run",
+    "Python.main (1).executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -128,10 +125,34 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
+    "settings.editor.selected.configurable": "jupyter.general.settings"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.main (1)">
+    <configuration name="Saiko_demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="StudentDashBoard" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Saiko_demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="Sample" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="StudentDashBoard" />
       <option name="ENV_FILES" value="" />
@@ -157,7 +178,31 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="main (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="StudentDashBoard" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="student" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="StudentDashBoard" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -173,7 +218,7 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/.venv/main.py" />
+      <option name="SCRIPT_NAME" value="C:\Users\M. SAI KIRAN\PycharmProjects\StudentDashBoard\.venv\student.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -184,8 +229,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.main (1)" />
+        <item itemvalue="Python.Saiko_demo" />
+        <item itemvalue="Python.student" />
         <item itemvalue="Python.Sample" />
-        <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
   </component>
@@ -217,7 +264,8 @@
       <workItem from="1797243763151" duration="356000" />
       <workItem from="1797244756649" duration="4473000" />
       <workItem from="1797489979125" duration="1202000" />
-      <workItem from="1797505294220" duration="2988000" />
+      <workItem from="1797505294220" duration="3138000" />
+      <workItem from="1798042472890" duration="9000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -299,7 +347,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796028553229</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Pandas commit">
+      <option name="closed" value="true" />
+      <created>1797508710949</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1797508710949</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -307,7 +363,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+    <MESSAGE value="Pandas commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pandas commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/StudentDashBoard$emp.coverage" NAME="emp Coverage Results" MODIFIED="1797508615926" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
